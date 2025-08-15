@@ -144,5 +144,5 @@ Berikut adalah detail untuk setiap endpoint yang tersedia.
 Proyek ini dilisensikan di bawah Lisensi MIT. Lihat file LICENSE untuk detail lebih lanjut.
 
 <p align="center">
-Dibuat dengan ❤️ oleh <a href="https://github.com/ekawipa">ekawipa</a>
+Dibuat dengan ❤️ dan penuh sayang oleh <a href="https://github.com/ekawipa">Eka W. Prasetya</a>
 </p>
